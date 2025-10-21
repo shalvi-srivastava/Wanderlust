@@ -1,0 +1,90 @@
+body {
+  font-family: "Poppins", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+.card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+  /* transition: transform 0.3s ease-in-out;  */
+}
+
+.card-body {
+  padding: 0 !important;
+}
+.card-text p {
+  font-weight: 400;
+}
+.card-title {
+  font-weight: 600 !important;
+}
+.card-link {
+  text-decoration: none;
+}
+
+.card-img-overlay {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+.card:hover .card-img-overlay {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.2); /* soft white tint */
+}
+
+/* Heart icon */
+.fa-heart {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  color: #ff385c;
+}
+.crd {
+  border: none !important;
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease-in-out; /* smooth zoom */
+}
+
+.crd:hover {
+  transform: scale(1.05); /* zoom in */
+  cursor: pointer; /* optional, gives clickable feel */
+}
+.add-btn {
+  background-color: #ff385c !important;
+  outline: none;
+  border: none;
+  /* border-radius: 2rem; */
+  /* font-weight: 600; */
+  /* font-size: 1rem; */
+}
+
+.btn-dark:hover {
+  background-color: #333;
+  transform: translateY(-1px);
+  transition: 0.2s ease-in-out;
+}
+
+.shadow-lg {
+  padding: 2rem;
+}
+.form-control {
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+}
+
+h2,p{
+  color: #222;
+}

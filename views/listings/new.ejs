@@ -1,0 +1,126 @@
+<% layout("./layouts/boilerplate")-%>
+<div class="row mt-5">
+  <div class="col-8 offset-2">
+    <div class="card shadow-lg border-0 rounded-4">
+      <div class="card-body p-5">
+        <!-- Page Heading -->
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Add a New Stay</h2>
+          <p class="text-muted mb-0">
+            Share details about your property so guests can discover and book
+            it.
+          </p>
+        </div>
+
+        <!-- Form -->
+        <form
+          action="/listings"
+          method="post"
+          novalidate
+          class="needs-validation"
+          enctype="multipart/form-data"
+        >
+          <!-- Title -->
+          <div class="mb-3">
+            <label for="title" class="form-label">Stay Title</label>
+            <input
+              type="text"
+              id="title"
+              name="listing[title]"
+              placeholder="e.g. Cozy 2BHK near Park Street"
+              class="form-control"
+              required
+            />
+            <div class="invalid-feedback">
+              Give your stay a short and catchy title.
+            </div>
+          </div>
+
+          <!-- Price -->
+          <div class="mb-3">
+            <label for="price" class="form-label">Price per Night (₹)</label>
+            <input
+              type="number"
+              id="price"
+              name="listing[price]"
+              class="form-control"
+              placeholder="e.g. 2500"
+              min="500"
+              required
+            />
+            <div class="invalid-feedback">
+              Please enter a valid nightly price (minimum ₹500).
+            </div>
+          </div>
+
+          <!-- Description -->
+          <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea
+              id="description"
+              name="listing[description]"
+              placeholder="Describe your stay (neighborhood, vibes, amenities)"
+              class="form-control"
+              rows="3"
+              required
+            ></textarea>
+            <div class="invalid-feedback">
+              Tell guests a little about your place.
+            </div>
+          </div>
+
+          <!-- Location + Country -->
+          <div class="row">
+            <div class="mb-3 col-5">
+              <label for="location" class="form-label">City / Area</label>
+              <input
+                type="text"
+                id="location"
+                name="listing[location]"
+                placeholder="e.g. Bangalore, Indiranagar"
+                class="form-control"
+                required
+              />
+              <div class="invalid-feedback">Please enter the city or area.</div>
+            </div>
+            <div class="mb-3 col-7">
+              <label for="country" class="form-label">Country</label>
+              <input
+                type="text"
+                id="country"
+                name="listing[country]"
+                placeholder="e.g. India"
+                class="form-control"
+                required
+              />
+              <div class="invalid-feedback">Country name is required.</div>
+            </div>
+          </div>
+
+          <!-- Image -->
+          <div class="mb-3">
+            <label for="image" class="form-label">Add some images</label>
+            <input
+              type="file"
+              id="image"
+              name="listing[image]"
+              placeholder="Paste an image URL (e.g. https://example.com/photo.jpg)"
+              class="form-control"
+              required
+            />
+            <div class="invalid-feedback">
+              Please add at least one valid image URL.
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <div class="text-center">
+            <button type="submit" class="btn btn-dark add-btn mt-3 px-4 py-2">
+              Publish Stay
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

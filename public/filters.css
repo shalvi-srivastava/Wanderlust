@@ -1,0 +1,105 @@
+.filters {
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.filters-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  overflow: hidden;
+}
+
+/* Arrows — inline now, not absolute */
+.scroll-btn {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 0.5rem 0 0.5rem;
+  /* box-shadow: 0 0 6px rgba(0, 0, 0, 0.1); */
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+.scroll-btn:hover {
+  background-color: #f5f5f5;
+  transform: scale(1.1);
+}
+
+/* Scrollable filters */
+.filters-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  flex: 1; /* takes full width between arrows and filter button */
+}
+.filters-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Filter icons */
+.filter {
+  opacity: 0.7;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  width: 85px;
+  padding: 10px 0;
+  border-radius: 10px;
+  transition: all 0.25s ease-in-out;
+}
+.filter:hover {
+  opacity: 1;
+  background-color: #f8f8f8;
+  transform: scale(1.05);
+}
+.filter i {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  color: #444;
+}
+.filter p {
+  font-size: 0.75rem;
+  margin: 0;
+  color: #333;
+}
+
+/* Filter Button on same row (right side) */
+.filter-btn {
+  border: 1.5px solid #333;
+  border-radius: 0.75rem;
+  padding: 0.4rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background-color: #fff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+.filter-btn:hover {
+  background-color: #f8f8f8;
+  transform: scale(1.05);
+}
+.filter-btn i {
+  font-size: 1rem;
+  color: #444;
+}
+.filter-btn p {
+  margin: 0;
+  color: #333;
+}

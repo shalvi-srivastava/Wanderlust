@@ -1,0 +1,93 @@
+.show-img {
+  height: 30vh;
+}
+
+.btns {
+  display: flex;
+}
+.show-card {
+  padding-left: 0;
+  padding-right: 0;
+}
+.rating-stars {
+  display: inline-flex;
+  flex-direction: row-reverse; /* 5 star on left, 1 on right */
+  /* justify-content: flex-start; */
+  margin-bottom: 1rem;
+}
+
+.rating-stars input {
+  display: none; /* hide radios */
+}
+
+.rating-stars label {
+  font-size: 2rem;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0 0.1rem;
+}
+
+/* Make selected star + all before it gold */
+.rating-stars input:checked ~ label i {
+  color: #ffc107;
+}
+
+/* Hover effect */
+.rating-stars label:hover,
+.rating-stars label:hover ~ label {
+  color: #ffc107;
+}
+.review-card {
+  border-radius: 15px;
+  border: 1px solid #ff385c !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.review-stars i {
+  font-size: 1rem;
+  margin-left: 2px;
+}
+
+.review-card {
+  border: 1px solid #ff385c !important; /* Airbnb pinkish red */
+  border-radius: 15px;
+  padding: 1rem !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+.review-stars i {
+  font-size: 1rem;
+  margin-right: 2px;
+}
+.dropdown .btn {
+  color: #666;
+}
+.dropdown .btn:hover {
+  background-color: transparent;
+  color: #000;
+}
+.was-validated .form-control:valid,
+.was-validated .form-control.is-valid {
+  background-image: none !important;
+}
+.btn-close:focus {
+  box-shadow: none !important;
+}
+
+#map {
+  height: 400px;
+  width: 90vh;
+}
+
+
+.mapboxgl-popup-close-button{
+  outline: none !important;
+}

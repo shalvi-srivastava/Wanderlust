@@ -1,0 +1,66 @@
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container-fluid">
+    <!-- Left: Brand -->
+    <a class="navbar-brand d-flex align-items-center" href="/listings">
+      <i class="fa-solid fa-location-arrow me-2"></i>
+      <p class="m-0">wanderlust</p>
+    </a>
+
+    <!-- Mobile Toggler -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavAltMarkup"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto">
+        <!-- Center: Search Bar -->
+
+        <form class="d-none d-lg-flex mx-auto search-bar">
+          <input
+            class="form-control"
+            type="search"
+            placeholder="Search destinations..."
+            aria-label="Search"
+          />
+          <button class="btn" type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+      </div>
+      <!-- Right: Links -->
+
+      <div class="navbar-nav ms-auto align-items-center">
+        <a class="nav-link" href="/listings/new">Become a host</a>
+        <% if (!currUser) { %>
+        <a class="nav-link" href="/login">
+          <i class="fa-solid fa-circle-user"></i>
+        </a>
+        <% } %> <% if (currUser) { %>
+        <div class="nav-item dropdown">
+          <a
+            class="nav-link"
+            href="#"
+            id="userMenu"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            <i class="fa-solid fa-circle-user"></i>
+          </a>
+          <ul
+            class="dropdown-menu dropdown-menu-end"
+            aria-labelledby="userMenu"
+          >
+            <li><a class="dropdown-item" href="/logout">Logout</a></li>
+          </ul>
+        </div>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</nav>

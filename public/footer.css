@@ -1,0 +1,67 @@
+.f-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f8f8;
+  color: #222;
+  padding: 1.5rem 2rem;
+  font-size: 0.95rem;
+  border-top: 1px solid #ddd;
+}
+
+.f-info-left,
+.f-info-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.f-info-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.f-info-links a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.f-info-links a:hover {
+  /* color: #000; */
+  text-decoration: underline;
+}
+
+.f-info-links .dot {
+  margin: 0 0.5rem;
+  /* color: #999; lighter grey, subtle */
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.f-loc-info {
+  /* color: #444; */
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.f-info-socials {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease-in-out; /* smooth zoom */
+
+  /* color: #555; */
+}
+
+.f-info-socials i:hover {
+  color: #222;
+  cursor: pointer;
+  transform: scale(1.5); /* zoom in */
+}
+.span{font-weight: 500;}

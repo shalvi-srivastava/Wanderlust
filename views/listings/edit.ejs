@@ -1,0 +1,102 @@
+<% layout("./layouts/boilerplate")-%>
+
+<div class="row mt-3">
+  <div class="col-8 offset-2">
+    <h3>Edit your Stay</h3>
+    <form
+      action="/listings/<%=listing.id%>?_method=PUT"
+      method="post"
+      enctype="multipart/form-data"
+      novalidate
+      class="needs-validation"
+    >
+      <div class="mb-3">
+        <label for="title" class="form-label">Stay Title</label>
+        <input
+          type="text"
+          name="listing[title]"
+          value="<%=listing.title%>"
+          class="form-control"
+          required
+        />
+        <div class="invalid-feedback">Title is required!</div>
+        <div class="invalid-feedback">
+          Give your stay a short and catchy title.
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="price" class="form-label">Price per Night (₹)</label>
+        <input
+          type="number"
+          name="listing[price]"
+          value="<%= listing.price %>"
+          class="form-control"
+          required
+          min="0"
+        />
+        <div class="invalid-feedback">
+          Please enter a valid nightly price (minimum ₹500).
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <input
+          type="text"
+          name="listing[description]"
+          value="<%=listing.description%>"
+          class="form-control"
+          required
+        />
+        <div class="invalid-feedback">
+          Tell guests a little about your place.
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="mb-3 col-5">
+          <label for="location" class="form-label">City / Area</label>
+          <input
+            type="text"
+            name="listing[location]"
+            value="<%=listing.location%>"
+            class="form-control"
+            required
+          />
+          <div class="invalid-feedback">Please enter the city or area.</div>
+        </div>
+
+        <div class="mb-3 col-7">
+          <label for="country" class="form-label">Country</label>
+          <input
+            type="text"
+            name="listing[country]"
+            value="<%= listing.country %>"
+            class="form-control"
+            required
+          />
+          <div class="invalid-feedback">Country name is required.</div>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="image" class="form-label">Images</label>
+        <input
+          type="file"
+          name="listing[image]"
+          value="<%= listing.image.url %>"
+          class="form-control"
+          required
+        />
+        <div class="invalid-feedback">
+          Please add at least one valid image URL.
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-dark add-btn mt-3 mb-3">Edit</button>
+    </form>
+  </div>
+</div>
+
+<script src="/javascript/script.js"></script>

@@ -1,0 +1,106 @@
+.navbar {
+  height: 5rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 0.7rem 2rem !important;
+  z-index: 1000;
+}
+
+/* Brand */
+.fa-location-arrow {
+  color: #ff385c;
+  font-size: 1.8rem;
+}
+
+.navbar-brand p {
+  color: #ff385c;
+  font-weight: 600;
+  font-family:  cursive;
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar-brand:hover p {
+  color: #e31b5f;
+}
+
+/* Links */
+.nav-link {
+  color: #222 !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  margin: 0 0.4rem;
+}
+
+.nav-link:hover {
+  color: #ff385c !important;
+}
+
+/* Search Bar (center) */
+.search-bar {
+  background-color: #fff;
+  border: 1px solid #ff385c;
+  border-radius: 50px;
+  padding: 0.2rem 0.4rem;
+  width: 400px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  box-shadow: none;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  padding-left: 1rem;
+}
+
+.search-bar button {
+  border: none;
+  background-color: #ff385c;
+  color: white;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+/* .search-bar button:hover {
+  /* background-color: #e3/1b5f; */
+ 
+
+.fa-circle-user{
+  font-size: xx-large;
+}
+
+/* Responsive tweaks */
+@media (max-width: 991px) {
+  .search-bar {
+    display: none !important;
+  }
+  .navbar {
+    padding: 0.8rem 1rem !important;
+  }
+}
+
+/* Fix layout alignment */
+.container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+
